@@ -23,5 +23,5 @@ Verificação de colisão limpa em 2/12/2026: zero resultados na web como empres
 
 - E-mails de parceria assinados como "The Comb Films team".
 - Hospedagem gratuita por ora (GitHub Pages / Codeberg Pages); domínio próprio comprado somente com as primeiras doações, com registro defensivo das duas grafias (combfilms e combfilm).
-- Candidato a endereço gratuito: frame.js.org (verificado livre na lista oficial do js.org em 2/12/2026; reivindicação via pull request).
+- Endereços gratuitos: **combfilms.js.org** (verificado livre na lista oficial do js.org em 2/12/2026; reivindicação via pull request quando o site estiver no ar) e **combfilms.eu.org** (solicitação aberta ao EU.org em 2/12/2026; aprovação em semanas ou meses).
 - Conceito visual da colmeia (favo, hexágonos, caleidoscópio) permanece.

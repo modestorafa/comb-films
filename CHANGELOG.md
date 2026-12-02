@@ -9,7 +9,7 @@ Formato baseado em Keep a Changelog. Toda release publica o SHA-256 de `frame.ht
 - Rebrand completo do protótipo FRAME: logo hexagonal, quadros de exibição em favo (clip-path hexagonal), paginação-caleidoscópio no lugar da rolagem infinita (com fallback estático para `prefers-reduced-motion`).
 - Formulário de doação voluntária com destino verificável (campo "adicione mais mel" para preservação de abelhas).
 - Hospedagem gratuita: GitHub Pages (`modestorafa.github.io/comb-films`) ou Codeberg Pages; domínio próprio comprado somente com as primeiras doações.
-- Subdomínio js.org como candidato a endereço gratuito (frame.js.org verificado livre em 2/12/2026).
+- Endereço gratuito: combfilms.js.org (verificado livre na lista oficial do js.org em 2/12/2026; pedido via pull request quando o site estiver no ar). Solicitação de combfilms.eu.org aberta junto ao EU.org (aprovação leva semanas ou meses).
 
 ## [0.1.0] — protótipo FRAME
 
