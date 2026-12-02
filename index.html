@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Comb Films — agregador de filmagens com licença livre e aberta, feitas por humanos, para cineastas e criadores de conteúdo. Projeto open source BRICS-Y.">
+<title>Comb Films — agregador de filmagens livres</title>
+<style>
+:root{--bg:#161512;--panel:#1f1c17;--amber:#f5a623;--gold:#ffd166;--text:#f2ead8;--muted:#b8ab91}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;padding:0 1.25rem}
+a{color:var(--gold)}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 0 3rem}
+header{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem}
+h1{font-size:2rem;letter-spacing:.5px}
+h1 span{color:var(--amber)}
+.tagline{color:var(--muted);font-size:1.05rem;margin-bottom:2rem}
+.hexrow{display:flex;gap:.4rem;margin:0 0 2rem}
+section{background:var(--panel);border:1px solid #33291c;border-radius:10px;padding:1.25rem 1.4rem;margin-bottom:1.25rem}
+h2{font-size:1.1rem;color:var(--amber);margin-bottom:.6rem}
+ul{padding-left:1.2rem}
+li{margin:.3rem 0}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding-top:1rem}
+.badge{display:inline-block;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:.15rem .7rem;font-size:.8rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<svg width="56" height="50" viewBox="0 0 60 52" aria-hidden="true"><polygon points="15,2 45,2 58,26 45,50 15,50 2,26" fill="none" stroke="#f5a623" stroke-width="3"/><polygon points="22,12 38,12 46,26 38,40 22,40 14,26" fill="#f5a623" opacity=".85"/></svg>
+<h1>Comb <span>Films</span></h1>
+</header>
+<p class="tagline">Agregador de filmagens com licença livre e aberta, feitas por humanos, para cineastas e criadores de conteúdo.<br>An aggregator of freely and openly licensed, human-shot footage for filmmakers and content creators.</p>
+<p class="badge">pré-release · open source · local-first</p>
+<section>
+<h2>Missão</h2>
+<p>Uma plataforma open source que agrega filmagens de licença livre e aberta para capacitar cineastas e criadores de conteúdo a criar com qualidade e exuberância de nível humano. Cada clipe credita sua fonte e leva ao host original para download direto na resolução escolhida ou redirecionamento, conforme o que o host permite. Financiado por doações, sem publicidade e sem paywall na agregação.</p>
+</section>
+<section>
+<h2>Como funciona</h2>
+<ul>
+<li>Grade em favo de mel: quadros hexagonais com prévia em vídeo ao passar o mouse, som só quando você pede.</li>
+<li>Paginação-caleidoscópio: a grade gira para revelar a leva seguinte, no lugar da rolagem infinita.</li>
+<li>Filtros por conteúdo: tema, cor e paleta, estilo de filmagem, clima, ângulo e iluminação.</li>
+<li>Funciona offline, em um único arquivo, sem telemetria. Chaves de API ficam cifradas no seu dispositivo.</li>
+</ul>
+</section>
+<section>
+<h2>Acessibilidade é princípio fundador</h2>
+<p>Navegação 100% por teclado, contraste WCAG AA, rótulos para leitores de tela, movimento reduzido respeitado (<code>prefers-reduced-motion</code> desliga a rotação do caleidoscópio), interface em 4 línguas BRICS. O guia completo vive no repositório e é re-checado a cada release.</p>
+</section>
+<section>
+<h2>Documentação</h2>
+<ul>
+<li><a href="https://github.com/modestorafa/comb-films">Repositório no GitHub</a></li>
+<li><a href="https://github.com/modestorafa/comb-films/tree/main/docs/design-guide">Design Guide Book</a> — nome, inspiração, raciocínio, UI/UX e acessibilidade</li>
+<li><a href="https://github.com/modestorafa/comb-films/blob/main/docs/decisions/ADR-001-nome-comb-films.md">ADR-001: a decisão do nome</a></li>
+</ul>
+</section>
+<section>
+<h2>Doações</h2>
+<p>O projeto se sustenta por doação voluntária e transparente. O campo "adicione mais mel" vai para a preservação de abelhas — destino final em confirmação com a organização escolhida.</p>
+</section>
+<footer>Comb Films · projeto do ecossistema BRICS-Y · licença GPL-3.0 em confirmação</footer>
+</div>
+</body>
+</html>
